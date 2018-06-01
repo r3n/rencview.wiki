@@ -13,4 +13,7 @@ To do next
 * Find out what files are needed for OpenGL
 * Find out how to import the files
 * Use a module construct to add it all
-* Create a wikipage for links to OpenGL documentation and tutorials etc. 
+* Create a wikipage for links to OpenGL documentation and tutorials etc. (done)
+
+* Document the make and compile process for Ren-C on all platforms using the additional module component
+ 
