@@ -4,3 +4,6 @@
 ## Language bindings
 for inspiration
 [Language bindings](https://www.khronos.org/opengl/wiki/Language_bindings)
+
+## Alternative solution thru ANGLE
+[ANGLE - Almost Native Graphics Layer Engine]{https://chromium.googlesource.com/angle/angle/+/master/README.md)
