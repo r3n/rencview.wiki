@@ -7,3 +7,6 @@ for inspiration
 
 ## Alternative solution thru ANGLE
 [ANGLE - Almost Native Graphics Layer Engine](https://chromium.googlesource.com/angle/angle/+/master/README.md)
+
+## GUI Kit info
+[OpenGL UI Library](https://en.wikipedia.org/wiki/OpenGL_User_Interface_Library)
