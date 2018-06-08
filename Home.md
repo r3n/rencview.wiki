@@ -9,11 +9,19 @@ You are invited to join in learning ;-)
 The structure of the solution.
 We want to make use of the module support of R3.
 
-To do next
+Done
 * Find out what files are needed for OpenGL
-* Find out how to import the files
-* Use a module construct to add it all
-* Create a wikipage for links to OpenGL documentation and tutorials etc. (done)
+        (All files should be available on your OS of choice. Even on Macs it is until the new policy is in effect.)
+* Create a wikipage for links to OpenGL documentation and tutorials etc. 
+        (Okay a work in progress always room for improvements).
 
-* Document the make and compile process for Ren-C on all platforms using the additional module component
- 
+Under investigation
+* Find out how to import the files
+        (Crude import file created. Needs a lot of finetuning.)
+
+To do next
+* Compile and describe the compilation process for REN-C.
+* Use a module construct to add a basic module
+* Connect REN-C and the module
+* Compile and describe the compilation process for REN-C with the basic module
+* Build and extend a new View module step by step using small steps while documenting the process supporting new contributors.
