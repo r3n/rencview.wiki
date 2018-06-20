@@ -14,13 +14,13 @@ Done
         (All files should be available on your OS of choice. Even on Macs it is until the new policy is in effect.)
 * Create a wikipage for links to OpenGL documentation and tutorials etc. 
         (Okay a work in progress always room for improvements).
+* Compile and describe the compilation process for REN-C. (macOS)
 
 Under investigation
 * Find out how to import the files
         (Crude import file created. Needs a lot of finetuning.)
 
 To do next
-* Compile and describe the compilation process for REN-C.
 * Use a module construct to add a basic module
 * Connect REN-C and the module
 * Compile and describe the compilation process for REN-C with the basic module
