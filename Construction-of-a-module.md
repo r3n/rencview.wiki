@@ -1,0 +1,17 @@
+So compiling Ren-C added to the list of tiny successes.
+
+Now it is time to review how to extend Ren-C with the capability to do some graphics work.
+
+If the OpenGL drivers are present in the system we need to talk to them inside the module.
+
+(Note: I am struggling a bit on this.)
+If the module is a .reb script how do we do this?
+If the module is a compiled unit, how to tie the knot to Ren-C?
+
+How did R2 go about the trick. Know R2 used AGG.
+
+In the repo there is an Atronix (Shixin Zeng, https://github.com/zsx ) clone that is said still has some code for this in it.
+
+Back to find and study that. 
+
+If you have thoughts about this and like to share them.. go ahead, please be my guest.
