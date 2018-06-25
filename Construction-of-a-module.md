@@ -14,4 +14,6 @@ In the repo there is an Atronix (Shixin Zeng, https://github.com/zsx ) clone tha
 
 Back to find and study that. 
 
+If the OpenGL depends on the drivers on the video card, perhaps going via OpenGL is not the best option after all and using the OS preference (Direct3D11 on Win and Metal on macOS) will be better, letting the OS care about installed drivers/graphics cards.
+
 If you have thoughts about this and like to share them.. go ahead, please be my guest.
